@@ -1,0 +1,24 @@
+Instalação sistema Mac Os em notebooks normais chamado Hackintosh
+O meu notebook é o ideapad 320 i3 de 6 geração de 8GB de ram.
+
+ **O que precisa antes da instalação:**
+Pen drive 8GB recomendado.
+
+    A imagem do sistema, utilizamos o Mojave -> Link : https://drive.google.com/file/d/1rHIgoVYRGow4F8FyuzBzOk4bw_v-gIgv/view
+    Etcher, programa que cria nosso pen drive brotável com a imagem do sistema link -> https://www.balena.io/etcher/
+
+    - **Instruções**
+
+    Faça a descompressão da imagem. utilizando o 7zip descompactando a imagem.
+    Selecione o arquivo .raw em seu computador.
+    Selecione o seu pen drive na lista de unidades.
+    Clique no botão Flash e aguarde o término.
+    O procedimento pode demorar entre 20 a 40 minutos.
+
+    Pasta EFI, são drivers do sistema para funcionar corretamente. Para lenovo ideapad 320 → https://drive.google.com/drive/folders/1y4nMsTz7VoQSC0W8kMbVmwVj-psbWhuU?fbclid=IwAR2sQhG1zP95MgBQnHZP3cpYsYM_b2WgAXZDYJUvVI66lt7D8ggsGPoj4_s
+
+Assim já estará pronto para fazer a formatação em seu HD ou SSD ideal seria formatar do zero para sim ter maior fluidez no sistema, e dessa forma é essa abordagem. Assim iniciaremos o pen drive pelo boot, em seguida pode dar continuar, e na parte de escolher o disco selecione o seu HD ou SSD e formate em APFS só esperar terminar a instalação do sistema que leva em cerca de 10 a 20 minutos. 
+
+O ultimo passo é colocar a pasta EFI na raiz do sistema para isso podem utilizar esse vídeo:https://www.youtube.com/watch?v=5cC8z5p41D8
+
+Pronto seu sistema já está instalado corretamente.
