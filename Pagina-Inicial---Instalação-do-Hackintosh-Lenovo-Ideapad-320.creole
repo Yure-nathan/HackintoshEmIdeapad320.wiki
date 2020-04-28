@@ -1,4 +1,4 @@
-Instalação sistema Mac Os em notebooks normais chamado Hackintosh
+{{https://drive.google.com/file/d/13tm5FtntvdfwK3-GgCmAreTFZ58iIkaz/view?usp=sharing|Foto do sistema rodando }}Instalação sistema Mac Os em notebooks normais chamado Hackintosh
 O meu notebook é o ideapad 320 i3 de 6 geração de 8GB de ram.
 
  **O que precisa antes da instalação:**
